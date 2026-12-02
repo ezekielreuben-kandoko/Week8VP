@@ -9,11 +9,9 @@ export const mahasiswaService = {
     create(data: z.infer<typeof mahasiswa>) {
         return prisma.mahasiswa.create({ data });
     },
-    // PATCH: ubah sebagian field
     update(id: number, data: z.infer<typeof updateMahasiswa>) {
         return prisma.mahasiswa.update({ where: { id }, data });
     },
-    // PUT: ganti seluruh data (semua field wajib)
     replace(id: number, data: z.infer<typeof mahasiswa>) {
         return prisma.mahasiswa.update({ where: { id }, data });
     },

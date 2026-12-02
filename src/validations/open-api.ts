@@ -2,8 +2,6 @@ import { z } from 'zod';
 import { createDocument } from 'zod-openapi';
 import { kelas, mahasiswa, updateMahasiswa } from './mahasiswa.validation';
 import { matakuliah, updateMataKuliah } from './matakuliah.validation';
-
-// ---------- Bentuk response (sama dengan interface di src/models) ----------
 const errorResponse = z.object({
     error: z.string(),
 }).meta({ id: 'ErrorResponse' });
@@ -46,7 +44,6 @@ const mataKuliahKelasResponse = z.object({
     })),
 }).meta({ id: 'MataKuliahKelas' });
 
-// ---------- Helper ----------
 function json(schema: z.ZodType, description: string) {
     return {
         description,
@@ -73,7 +70,6 @@ const invalidId = error('Input tidak valid atau ID bukan angka positif');
 const mahasiswaNotFound = error('Mahasiswa tidak ditemukan');
 const mataKuliahNotFound = error('Mata kuliah tidak ditemukan');
 
-// ---------- Dokumen OpenAPI ----------
 export const openAPIDocument = createDocument({
     openapi: '3.1.0',
     info: {

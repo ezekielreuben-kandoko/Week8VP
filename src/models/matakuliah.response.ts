@@ -38,8 +38,6 @@ export function toMataKuliahResponse(matakuliah: MataKuliah): MataKuliahResponse
     };
 }
 
-// Satu mahasiswa bisa punya banyak baris kelas (beda tanggal),
-// jadi dibuat unik dulu supaya tampil satu kali per mata kuliah.
 export function toMataKuliahWithMahasiswaResponse(matakuliah: MataKuliahWithKelas): MataKuliahWithMahasiswaResponse {
     const unik = new Map<number, Mahasiswa>();
     for (const kelas of matakuliah.kelas) {

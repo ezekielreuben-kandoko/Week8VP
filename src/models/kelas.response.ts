@@ -8,7 +8,6 @@ export interface KelasResponse {
     jamKelas: string;
 }
 
-// tanggalKelas dikirim sebagai teks YYYY-MM-DD
 export function toKelasResponse(kelas: Kelas): KelasResponse {
     return {
         id: kelas.id,

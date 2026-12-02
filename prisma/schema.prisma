@@ -27,7 +27,6 @@ model Mahasiswa {
   @@map("mahasiswa")
 }
 
-// Pivot table many-to-many antara MataKuliah dan Mahasiswa
 model Kelas {
   id           Int      @id @default(autoincrement())
   matakuliahId Int      @map("matakuliah_id")

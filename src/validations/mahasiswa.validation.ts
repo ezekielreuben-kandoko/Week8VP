@@ -8,7 +8,6 @@ export const updateMahasiswa = mahasiswa.partial().refine(function hasFields(inp
     return Object.keys(input).length > 0;
 }, 'At least one field is required');
 
-// Body untuk menambahkan mahasiswa ke mata kuliah (+ tanggal dan jam kelas)
 export const kelas = z.object({
     matakuliahId: z.number().int().positive(),
     tanggalKelas: z.iso.date(),

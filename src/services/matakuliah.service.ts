@@ -9,7 +9,6 @@ export const mataKuliahService = {
             include: { kelas: { include: { mahasiswa: true } } },
         });
     },
-    // Daftar kelas (tanggal dan jam) milik satu mata kuliah
     listKelas(id: number) {
         return prisma.mataKuliah.findUnique({
             where: { id },
@@ -24,11 +23,9 @@ export const mataKuliahService = {
     create(data: z.infer<typeof matakuliah>) {
         return prisma.mataKuliah.create({ data });
     },
-    // PATCH: ubah sebagian field
     update(id: number, data: z.infer<typeof updateMataKuliah>) {
         return prisma.mataKuliah.update({ where: { id }, data });
     },
-    // PUT: ganti seluruh data (imageUrl yang tidak dikirim menjadi null)
     replace(id: number, data: z.infer<typeof matakuliah>) {
         return prisma.mataKuliah.update({ where: { id }, data: { ...data, imageUrl: data.imageUrl ?? null } });
     },
