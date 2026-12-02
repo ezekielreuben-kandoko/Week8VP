@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8f9e196e-1cda-41cc-bbdd-386b3c768f6b" name="Changes" comment="" />
+    <list default="true" id="8f9e196e-1cda-41cc-bbdd-386b3c768f6b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Week8.pdf" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,29 +28,32 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4804644287809383" />
-      <entry key="MS500" value="3.4055484185819123" />
-      <entry key="S2" value="9.04185995460965" />
-      <entry key="S5" value="14.073144396511113" />
-      <entry key="S10" value="17.2569727466091" />
-      <entry key="S30" value="20.194987972947164" />
-      <entry key="S60" value="21.065605180586395" />
-      <entry key="M2" value="21.564419206702556" />
-      <entry key="M5" value="23.472164749179072" />
-      <entry key="M10" value="27.98805258327985" />
-      <entry key="M15" value="31.547795079175202" />
-      <entry key="M30" value="38.94587988747493" />
-      <entry key="H1" value="53.680014903859586" />
-      <entry key="H2" value="82.55647909890396" />
-      <entry key="H4" value="116.51657429194944" />
-      <entry key="D1" value="167.11839300049948" />
-      <entry key="W1" value="178.92180274333793" />
+      <entry key="MS100" value="1.0017420026100727" />
+      <entry key="MS500" value="1.4914388703106098" />
+      <entry key="S2" value="4.018512318337645" />
+      <entry key="S5" value="10.575519520994346" />
+      <entry key="S10" value="20.658511117369056" />
+      <entry key="S30" value="40.19795359492415" />
+      <entry key="S60" value="49.21395406271961" />
+      <entry key="M2" value="55.78370465844341" />
+      <entry key="M5" value="65.55726171541987" />
+      <entry key="M10" value="75.16259360510522" />
+      <entry key="M15" value="81.38052733169171" />
+      <entry key="M30" value="92.53419614440364" />
+      <entry key="H1" value="109.42116365970656" />
+      <entry key="H2" value="139.47812256512708" />
+      <entry key="H4" value="174.62741386638197" />
+      <entry key="D1" value="227.42488168509686" />
+      <entry key="W1" value="239.81564353431938" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -56,37 +61,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="3.0643000582259756E-129" />
-      <entry key="S60" value="5.535612033215097E-65" />
-      <entry key="M2" value="7.440181941339696E-33" />
-      <entry key="M5" value="1.4371873775263115E-13" />
-      <entry key="M10" value="5.540691218140811E-7" />
-      <entry key="M15" value="1.2261042604347886E-4" />
-      <entry key="M30" value="0.0350765481437497" />
-      <entry key="H1" value="0.6385487928997791" />
-      <entry key="H2" value="2.759176342190063" />
-      <entry key="H4" value="5.749946907611757" />
-      <entry key="D1" value="10.614198035451833" />
-      <entry key="W1" value="11.791439745700789" />
+      <entry key="S30" value="2.2704811326537964E-134" />
+      <entry key="S60" value="1.506811578351779E-67" />
+      <entry key="M2" value="3.881773651603393E-34" />
+      <entry key="M5" value="4.410542944180139E-14" />
+      <entry key="M10" value="3.0693985107517826E-7" />
+      <entry key="M15" value="8.270281429936545E-5" />
+      <entry key="M30" value="0.028808012159547525" />
+      <entry key="H1" value="0.5786851129290643" />
+      <entry key="H2" value="2.6266582339707436" />
+      <entry key="H4" value="5.610168302180878" />
+      <entry key="D1" value="10.570751469056054" />
+      <entry key="W1" value="11.784532574892939" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4173604165109768" />
-      <entry key="MS500" value="3.36474663496927" />
-      <entry key="S2" value="9.005933687384681" />
-      <entry key="S5" value="14.05192268981569" />
-      <entry key="S10" value="17.2445178209543" />
-      <entry key="S30" value="20.190308590846165" />
-      <entry key="S60" value="21.063189903281486" />
-      <entry key="M2" value="21.56319113429047" />
-      <entry key="M5" value="23.471656144737494" />
-      <entry key="M10" value="27.987779748607007" />
-      <entry key="M15" value="31.5477248430001" />
-      <entry key="M30" value="38.98082781543056" />
-      <entry key="H1" value="54.318333990995" />
-      <entry key="H2" value="85.31527128478724" />
-      <entry key="H4" value="122.26614257515939" />
-      <entry key="D1" value="177.73247758464294" />
-      <entry key="W1" value="190.71322454151166" />
+      <entry key="MS100" value="0.08692341998265053" />
+      <entry key="MS500" value="1.0856813267580505" />
+      <entry key="S2" value="3.8451149032612704" />
+      <entry key="S5" value="10.467510501226963" />
+      <entry key="S10" value="20.588826853913673" />
+      <entry key="S30" value="40.16752596426919" />
+      <entry key="S60" value="49.19725828294575" />
+      <entry key="M2" value="55.774854298754484" />
+      <entry key="M5" value="65.55347381479152" />
+      <entry key="M10" value="75.16060596481925" />
+      <entry key="M15" value="81.37925096891026" />
+      <entry key="M30" value="92.56228167993737" />
+      <entry key="H1" value="109.99933158958198" />
+      <entry key="H2" value="142.1042604388057" />
+      <entry key="H4" value="180.23713538407722" />
+      <entry key="D1" value="237.99550726802275" />
+      <entry key="W1" value="251.60015632932829" />
     </decayedShown>
   </component>
   <component name="NoctuleProjectWorkspaceSettings">
@@ -102,32 +107,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/KULIAH/SEMESTER 3/VISUAL PROGRAMMING/Week8VP&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;pnpm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;D:\\KULIAH\\SEMESTER 3\\VISUAL PROGRAMMING\\Week8VP\\node_modules\\typescript\\lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/KULIAH/SEMESTER 3/VISUAL PROGRAMMING/Week8VP",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "pnpm",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "D:\\KULIAH\\SEMESTER 3\\VISUAL PROGRAMMING\\Week8VP\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\KULIAH\SEMESTER 3\VISUAL PROGRAMMING\Week8VP" />
@@ -253,7 +259,7 @@
       <workItem from="1796125818377" duration="1368000" />
       <workItem from="1796190544615" duration="4089000" />
       <workItem from="1796195563356" duration="7898000" />
-      <workItem from="1796208955667" duration="306000" />
+      <workItem from="1796208955667" duration="684000" />
     </task>
     <servers />
   </component>
