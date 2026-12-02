@@ -1,4 +1,4 @@
-import { Mahasiswa } from '@prisma/client';
+import {Mahasiswa} from '@prisma/client';
 
 export interface MahasiswaResponse {
     id: number;

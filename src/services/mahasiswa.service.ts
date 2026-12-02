@@ -1,22 +1,22 @@
-import { prisma } from '../prisma';
-import type { z } from 'zod';
-import type { kelas, mahasiswa, updateMahasiswa } from '../validations/mahasiswa.validation';
+import {prisma} from '../prisma';
+import type {z} from 'zod';
+import type {kelas, mahasiswa, updateMahasiswa} from '../validations/mahasiswa.validation';
 
 export const mahasiswaService = {
     list() {
-        return prisma.mahasiswa.findMany({ orderBy: [{ nim: 'asc' }, { id: 'asc' }] });
+        return prisma.mahasiswa.findMany({orderBy: [{nim: 'asc'}, {id: 'asc'}]});
     },
     create(data: z.infer<typeof mahasiswa>) {
-        return prisma.mahasiswa.create({ data });
+        return prisma.mahasiswa.create({data});
     },
     update(id: number, data: z.infer<typeof updateMahasiswa>) {
-        return prisma.mahasiswa.update({ where: { id }, data });
+        return prisma.mahasiswa.update({where: {id}, data});
     },
     replace(id: number, data: z.infer<typeof mahasiswa>) {
-        return prisma.mahasiswa.update({ where: { id }, data });
+        return prisma.mahasiswa.update({where: {id}, data});
     },
     remove(id: number) {
-        return prisma.mahasiswa.delete({ where: { id } });
+        return prisma.mahasiswa.delete({where: {id}});
     },
     addToKelas(mahasiswaId: number, data: z.infer<typeof kelas>) {
         return prisma.kelas.create({

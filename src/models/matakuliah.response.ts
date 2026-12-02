@@ -1,5 +1,5 @@
-import { Kelas, Mahasiswa, MataKuliah } from '@prisma/client';
-import { MahasiswaResponse, toMahasiswaResponse } from './mahasiswa.response';
+import {Kelas, Mahasiswa, MataKuliah} from '@prisma/client';
+import {MahasiswaResponse, toMahasiswaResponse} from './mahasiswa.response';
 
 export interface MataKuliahResponse {
     id: number;

@@ -1,4 +1,4 @@
-import { Kelas } from '@prisma/client';
+import {Kelas} from '@prisma/client';
 
 export interface KelasResponse {
     id: number;

@@ -1,8 +1,0 @@
-$kind: collection
-description: "Urutan: jalankan 'Get All Mata Kuliah' dulu supaya matakuliahId terisi otomatis, lalu Create Mahasiswa sebelum Update/Tambah ke kelas/Delete."
-variables:
-  baseUrl: http://localhost:3000
-  matakuliahId: ""
-  mahasiswaId: ""
-  matakuliahBaruId: ""
-  mahasiswaBaruId: ""

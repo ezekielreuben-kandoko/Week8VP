@@ -1,16 +1,17 @@
-import { z } from 'zod';
-import { createDocument } from 'zod-openapi';
-import { kelas, mahasiswa, updateMahasiswa } from './mahasiswa.validation';
-import { matakuliah, updateMataKuliah } from './matakuliah.validation';
+import {z} from 'zod';
+import {createDocument} from 'zod-openapi';
+import {kelas, mahasiswa, updateMahasiswa} from './mahasiswa.validation';
+import {matakuliah, updateMataKuliah} from './matakuliah.validation';
+
 const errorResponse = z.object({
     error: z.string(),
-}).meta({ id: 'ErrorResponse' });
+}).meta({id: 'ErrorResponse'});
 
 const mahasiswaResponse = z.object({
     id: z.int(),
     nama: z.string(),
     nim: z.string(),
-}).meta({ id: 'Mahasiswa' });
+}).meta({id: 'Mahasiswa'});
 
 const mataKuliahResponse = z.object({
     id: z.int(),
@@ -18,11 +19,11 @@ const mataKuliahResponse = z.object({
     kode: z.string(),
     namaDosen: z.string(),
     imageUrl: z.string().nullable(),
-}).meta({ id: 'MataKuliah' });
+}).meta({id: 'MataKuliah'});
 
 const mataKuliahWithMahasiswaResponse = mataKuliahResponse.extend({
     mahasiswa: z.array(mahasiswaResponse),
-}).meta({ id: 'MataKuliahWithMahasiswa' });
+}).meta({id: 'MataKuliahWithMahasiswa'});
 
 const kelasResponse = z.object({
     id: z.int(),
@@ -30,7 +31,7 @@ const kelasResponse = z.object({
     mahasiswaId: z.int(),
     tanggalKelas: z.iso.date(),
     jamKelas: z.string(),
-}).meta({ id: 'Kelas' });
+}).meta({id: 'Kelas'});
 
 const mataKuliahKelasResponse = z.object({
     id: z.int(),
@@ -42,12 +43,12 @@ const mataKuliahKelasResponse = z.object({
         jamKelas: z.string(),
         mahasiswa: mahasiswaResponse,
     })),
-}).meta({ id: 'MataKuliahKelas' });
+}).meta({id: 'MataKuliahKelas'});
 
 function json(schema: z.ZodType, description: string) {
     return {
         description,
-        content: { 'application/json': { schema } },
+        content: {'application/json': {schema}},
     };
 }
 
@@ -58,12 +59,12 @@ function error(description: string) {
 function body(schema: z.ZodType) {
     return {
         required: true,
-        content: { 'application/json': { schema } },
+        content: {'application/json': {schema}},
     };
 }
 
 const idParam = z.object({
-    id: z.int().positive().meta({ description: 'ID (angka)' }),
+    id: z.int().positive().meta({description: 'ID (angka)'}),
 });
 
 const invalidId = error('Input tidak valid atau ID bukan angka positif');
@@ -77,7 +78,7 @@ export const openAPIDocument = createDocument({
         version: '1.0.0',
         description: 'API untuk mengelola Mata Kuliah dan Mahasiswa (many-to-many lewat tabel kelas)',
     },
-    tags: [{ name: 'Mata Kuliah' }, { name: 'Mahasiswa' }],
+    tags: [{name: 'Mata Kuliah'}, {name: 'Mahasiswa'}],
     paths: {
         '/matakuliah': {
             get: {
@@ -102,7 +103,7 @@ export const openAPIDocument = createDocument({
             get: {
                 tags: ['Mata Kuliah'],
                 summary: 'Daftar kelas (tanggal dan jam) berdasarkan ID mata kuliah',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 responses: {
                     200: json(mataKuliahKelasResponse, 'Daftar kelas'),
                     400: invalidId,
@@ -114,7 +115,7 @@ export const openAPIDocument = createDocument({
             put: {
                 tags: ['Mata Kuliah'],
                 summary: 'Ganti seluruh data mata kuliah berdasarkan ID (semua field wajib)',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 requestBody: body(matakuliah),
                 responses: {
                     200: json(mataKuliahResponse, 'Mata kuliah diganti'),
@@ -126,7 +127,7 @@ export const openAPIDocument = createDocument({
             patch: {
                 tags: ['Mata Kuliah'],
                 summary: 'Ubah sebagian data mata kuliah berdasarkan ID',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 requestBody: body(updateMataKuliah),
                 responses: {
                     200: json(mataKuliahResponse, 'Mata kuliah diubah'),
@@ -138,9 +139,9 @@ export const openAPIDocument = createDocument({
             delete: {
                 tags: ['Mata Kuliah'],
                 summary: 'Hapus mata kuliah berdasarkan ID',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 responses: {
-                    204: { description: 'Mata kuliah dihapus' },
+                    204: {description: 'Mata kuliah dihapus'},
                     400: invalidId,
                     404: mataKuliahNotFound,
                 },
@@ -169,7 +170,7 @@ export const openAPIDocument = createDocument({
             put: {
                 tags: ['Mahasiswa'],
                 summary: 'Ganti seluruh data mahasiswa berdasarkan ID (semua field wajib)',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 requestBody: body(mahasiswa),
                 responses: {
                     200: json(mahasiswaResponse, 'Mahasiswa diganti'),
@@ -181,7 +182,7 @@ export const openAPIDocument = createDocument({
             patch: {
                 tags: ['Mahasiswa'],
                 summary: 'Ubah sebagian data mahasiswa berdasarkan ID',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 requestBody: body(updateMahasiswa),
                 responses: {
                     200: json(mahasiswaResponse, 'Mahasiswa diubah'),
@@ -193,9 +194,9 @@ export const openAPIDocument = createDocument({
             delete: {
                 tags: ['Mahasiswa'],
                 summary: 'Hapus mahasiswa berdasarkan ID',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 responses: {
-                    204: { description: 'Mahasiswa dihapus' },
+                    204: {description: 'Mahasiswa dihapus'},
                     400: invalidId,
                     404: mahasiswaNotFound,
                 },
@@ -205,7 +206,7 @@ export const openAPIDocument = createDocument({
             post: {
                 tags: ['Mahasiswa'],
                 summary: 'Tambahkan mahasiswa ke mata kuliah beserta tanggal dan jam kelas',
-                requestParams: { path: idParam },
+                requestParams: {path: idParam},
                 requestBody: body(kelas),
                 responses: {
                     201: json(kelasResponse, 'Mahasiswa ditambahkan ke kelas'),
