@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/mahasiswa/{{mahasiswaBaruId}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nama": "Eko Prasetyo"
+    }
+order: 3000

@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: ec7e3931-127b-4772-8a66-07235bc3bad8
+
+localResources:
+  collections:
+    - ../Akademik API

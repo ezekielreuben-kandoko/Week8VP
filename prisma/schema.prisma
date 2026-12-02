@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model MataKuliah {
+  id        Int     @id @default(autoincrement())
+  nama      String
+  kode      String  @unique
+  namaDosen String
+  imageUrl  String?
+  kelas     Kelas[]
+
+  @@map("matakuliah")
+}
+
+model Mahasiswa {
+  id    Int     @id @default(autoincrement())
+  nama  String
+  nim   String  @unique
+  kelas Kelas[]
+
+  @@map("mahasiswa")
+}
+
+// Pivot table many-to-many antara MataKuliah dan Mahasiswa
+model Kelas {
+  id           Int      @id @default(autoincrement())
+  matakuliahId Int      @map("matakuliah_id")
+  mahasiswaId  Int      @map("mahasiswa_id")
+  tanggalKelas DateTime @db.Date
+  jamKelas     String
+
+  matakuliah MataKuliah @relation(fields: [matakuliahId], references: [id], onDelete: Cascade)
+  mahasiswa  Mahasiswa  @relation(fields: [mahasiswaId], references: [id], onDelete: Cascade)
+
+  @@index([matakuliahId])
+  @@index([mahasiswaId])
+  @@map("kelas")
+}

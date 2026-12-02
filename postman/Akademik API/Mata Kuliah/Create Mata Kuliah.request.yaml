@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/matakuliah"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nama": "Jaringan Komputer",
+      "kode": "IF103",
+      "namaDosen": "Dr. Rina",
+      "imageUrl": "https://example.com/images/jarkom.jpg"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      const d = pm.response.json();
+      if (d.id) pm.collectionVariables.set('matakuliahBaruId', d.id);
+    language: text/javascript
+order: 3000

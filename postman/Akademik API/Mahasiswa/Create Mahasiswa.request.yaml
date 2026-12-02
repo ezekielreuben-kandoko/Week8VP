@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/mahasiswa"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "nama": "Eko",
+      "nim": "2024006"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      const d = pm.response.json();
+      if (d.id) pm.collectionVariables.set('mahasiswaBaruId', d.id);
+    language: text/javascript
+order: 2000
